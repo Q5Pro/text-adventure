@@ -1,0 +1,9 @@
+# Made in discord.gg/codeshare · astra-dev.com.tr
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/

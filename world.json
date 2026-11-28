@@ -1,0 +1,23 @@
+{
+  "_comment": "Made in discord.gg/codeshare · astra-dev.com.tr",
+  "intro": "You wake up in an abandoned lighthouse. A storm is coming, and the only way out is the boat at the dock - if you can find the engine key.",
+  "start": "entrance",
+  "goal": {"room": "dock", "item": "boat_key", "message": "You start the boat's engine and escape into the night. You win!"},
+  "rooms": {
+    "entrance": {"name": "Lighthouse Entrance", "description": "Damp stone walls. A spiral staircase leads up, a heavy door leads east.", "exits": {"up": "lamp_room", "east": "storage", "south": "dock"}, "items": ["note"]},
+    "lamp_room": {"name": "Lamp Room", "description": "The great lamp is dark. Wind howls through a broken window.", "exits": {"down": "entrance"}, "items": ["crowbar"]},
+    "storage": {"name": "Storage Room", "description": "Crates and rope everywhere. A trapdoor is set into the floor.", "exits": {"west": "entrance", "down": "cellar"}, "items": ["lantern"]},
+    "cellar": {"name": "Cellar", "description": "Pitch black and cold. Something metallic glints on a shelf.", "exits": {"up": "storage"}, "items": ["boat_key"]},
+    "dock": {"name": "Dock", "description": "Waves crash against an old motorboat tied to the pier.", "exits": {"north": "entrance"}, "items": ["boat"]}
+  },
+  "items": {
+    "note": {"name": "note", "description": "Scrawled handwriting: 'Key is below the crates. Bring light.'"},
+    "crowbar": {"name": "crowbar", "description": "A rusty but solid crowbar.", "use": "You swing the crowbar at nothing in particular."},
+    "lantern": {"name": "lantern", "description": "An oil lantern, still half full.", "use": "The lantern flickers on."},
+    "boat_key": {"name": "key", "description": "A small key on a float marked 'ENGINE'."},
+    "boat": {"name": "boat", "description": "A motorboat. It needs a key.", "fixed": true}
+  },
+  "locks": {
+    "storage:down": {"key": "crowbar", "message": "The trapdoor is nailed shut.", "unlock_message": "You pry the trapdoor open with the crowbar."}
+  }
+}
